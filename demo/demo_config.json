@@ -1,5 +1,6 @@
 {
   "project_name": "Eco-Bilge PRISMA 2020 Pipeline Demo",
+  "execution_mode": "OFFLINE_HEURISTIC",
   "scoring_thresholds": {
     "pass_min": 8,
     "doubt_min": 5,
