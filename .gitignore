@@ -1,3 +1,71 @@
-.env
-.venv/
+# ==========================================
+# PYTHON & ENVIRONMENT
+# ==========================================
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env/
+
+# ==========================================
+# SECRETS & CONFIGURATION (CRITICAL)
+# ==========================================
+# Protects Neon DB strings, Supabase keys, and Gemini API keys
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ==========================================
+# IDEs & EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS GENERATED FILES
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# ==========================================
+# PROJECT SPECIFIC OUTPUTS & CACHES
+# ==========================================
+# Streamlit local cache
+.streamlit/
+
+# Demo and pipeline run outputs
+demo/output/
+
+# Logs and temporary files
+*.log
+.temp/.venv/
+.venv/

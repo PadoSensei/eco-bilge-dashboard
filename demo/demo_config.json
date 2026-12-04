@@ -1,0 +1,40 @@
+{
+  "project_name": "Eco-Bilge PRISMA 2020 Pipeline Demo",
+  "scoring_thresholds": {
+    "pass_min": 8,
+    "doubt_min": 5,
+    "exclude_max": 4
+  },
+  "rules": {
+    "q3_kill_switch_active": true,
+    "description": "If Q3 (Quantitative Data) score is 0, the paper is instantly excluded regardless of total score."
+  },
+  "search_buckets": {
+    "population": [
+      "vessels under 400 GT",
+      "recreational craft",
+      "yachts",
+      "small boats",
+      "kleinboot",
+      "freizeitboot"
+    ],
+    "exposure": [
+      "bilge water",
+      "oily wastewater",
+      "TPH",
+      "PAH",
+      "hydrocarbons",
+      "detergents",
+      "surfactants",
+      "ölhaltiges abwasser",
+      "bilgenwasser"
+    ],
+    "process": [
+      "generation rates",
+      "discharge volumes",
+      "separation systems",
+      "separator"
+    ],
+    "context": ["coastal marinas", "estuaries", "ports", "lagoons", "hafen"]
+  }
+}
